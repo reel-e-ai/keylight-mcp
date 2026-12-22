@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "reel-e": { "type": "http", "url": "https://www.reel-e.ai/mcp" }
+  }
+}

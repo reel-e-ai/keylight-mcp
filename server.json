@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.reel-e/reel-e",
-  "title": "Reel-E",
-  "description": "Make and edit real estate listing videos, photos and websites from your AI assistant.",
-  "version": "1.0.1",
+  "title": "Reel-E Real Estate Video",
+  "description": "Real estate video from listing photos: make and edit listing videos, property videos and websites.",
+  "version": "1.0.2",
   "websiteUrl": "https://www.reel-e.ai/docs/ai-assistants",
   "repository": {
     "url": "https://github.com/reel-e-ai/keylight-mcp",

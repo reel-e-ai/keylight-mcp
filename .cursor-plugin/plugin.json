@@ -1,0 +1,12 @@
+{
+  "name": "reel-e",
+  "displayName": "Reel-E Real Estate Video",
+  "version": "1.0.2",
+  "description": "Make and edit real estate listing videos from listing photos or a listing link.",
+  "author": { "name": "Reel-E", "email": "support@reel-e.ai" },
+  "homepage": "https://www.reel-e.ai/docs/ai-assistants",
+  "repository": "https://github.com/reel-e-ai/keylight-mcp",
+  "license": "MIT",
+  "logo": "assets/reel-e-logo.png",
+  "keywords": ["real estate", "listing video", "property video", "real estate video", "photo to video"]
+}

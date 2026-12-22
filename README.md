@@ -1,6 +1,7 @@
-# Reel-E MCP server
+# Reel-E: real estate listing videos from your AI assistant
 
-Make and edit real estate listing videos, photos and websites from your AI assistant.
+Turn listing photos or a listing link into a real estate video, then edit it by asking. Works in ChatGPT,
+Claude, Cursor, Gemini CLI and any assistant that takes a remote MCP server.
 
 Reel-E turns a listing's photos into cinematic videos in every format, a listing website and
 professional photo edits. This server lets an AI assistant do that work in your Reel-E account: start
@@ -65,3 +66,7 @@ Email [support@reel-e.ai](mailto:support@reel-e.ai) and say which assistant you 
 
 - [Privacy Policy](https://www.reel-e.ai/privacy-policy)
 - [Terms of Service](https://www.reel-e.ai/terms-of-service)
+
+## License
+
+The files in this repository are MIT licensed. The Reel-E name, logo and hosted service are not part of that license.

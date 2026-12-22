@@ -1,0 +1,8 @@
+{
+  "name": "reel-e",
+  "version": "1.0.2",
+  "description": "Make and edit real estate listing videos from listing photos or a listing link.",
+  "mcpServers": {
+    "reel-e": { "httpUrl": "https://www.reel-e.ai/mcp" }
+  }
+}
